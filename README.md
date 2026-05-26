@@ -7,7 +7,6 @@ This project explores the shopping behavior of users on the Instacart grocery de
 
 ## Project Structure
 - `Instacart_Feature_Engineering_Pipeline.ipynb`: Jupyter notebook containing the full data pipeline, from EDA to model evaluation.
-- `Instacart_Feature_Engineering_Pipeline.html`: Compiled HTML report of the code and outputs.
 - `Report.pdf`: The final academic summary and technical report of the findings.
 - `data/`: Folder containing the Instacart dataset (orders, products, aisles, etc.). [Dataset available on Kaggle](https://www.kaggle.com/datasets/psparks/instacart-market-basket-analysis).
 
